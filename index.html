@@ -6,7 +6,16 @@
     <title>Промт-инжиниринг в кино и искусстве | ЛЭТИ</title>
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
+  <body class="is-loading">
+    <div class="preloader" id="preloader" aria-hidden="true">
+      <div class="preloader-core">
+        <p class="preloader-brand">LETI<span>Prompt</span></p>
+        <div class="preloader-bar">
+          <span></span>
+        </div>
+      </div>
+    </div>
+
     <header class="header">
       <div class="container nav-wrap">
         <a href="#home" class="logo">LETI<span>Prompt</span></a>
@@ -28,16 +37,33 @@
         <div class="container hero-grid">
           <div class="hero-text reveal">
             <p class="badge">Учебный проект 2 курса СПбГЭТУ «ЛЭТИ»</p>
-            <h1>Промт-инжиниринг — новая профессия в кино и искусстве</h1>
+            <div class="brand-lab reveal" id="brandLab" aria-label="Анимированный логотип проекта">
+              <span class="brand-letter style-neon" data-alt="P">P</span>
+              <span class="brand-letter style-solid" data-alt="R">R</span>
+              <span class="brand-letter style-outline" data-alt="O">O</span>
+              <span class="brand-letter style-glow" data-alt="M">M</span>
+              <span class="brand-letter style-solid" data-alt="P">P</span>
+              <span class="brand-letter style-neon" data-alt="T">T</span>
+              <span class="brand-dash">/</span>
+              <span class="brand-letter style-outline" data-alt="A">A</span>
+              <span class="brand-letter style-glow" data-alt="R">R</span>
+              <span class="brand-letter style-solid" data-alt="T">T</span>
+            </div>
+            <h1 class="hero-title">
+              <span class="title-line line-a">ПРОМТ-ИНЖИНИРИНГ</span>
+              <span class="title-line line-b">новая профессия</span>
+              <span class="title-line line-c">в кино и искусстве</span>
+            </h1>
             <p class="subtitle">
               Нейросети уже меняют сценарии, кадры, анимацию и реставрацию. Но качественный
               результат появляется только тогда, когда задачей управляет промт-инженер.
             </p>
             <a href="#about" class="btn">Узнать подробнее</a>
           </div>
-          <div class="hero-visual reveal">
+          <div class="hero-visual reveal" id="heroVisual">
             <div class="orb orb-1"></div>
             <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
             <div class="hero-float card-one">
               <p class="mini-title">Что?</p>
               <strong>Роль промт-инженера</strong>
@@ -176,6 +202,54 @@
         </div>
       </section>
 
+      <section class="section" id="cases">
+        <div class="container">
+          <h2 class="reveal">Кейсы и применение</h2>
+          <div class="cards-grid">
+            <article class="feature-card reveal">
+              <span class="icon">🎞️</span>
+              <h3>Кейс: Концепт трейлера</h3>
+              <p>
+                За 1 вечер команда сгенерировала 40 визуальных сцен под разные жанры и выбрала
+                финальную стилистику без долгого предпродакшена.
+              </p>
+            </article>
+            <article class="feature-card reveal">
+              <span class="icon">🖼️</span>
+              <h3>Кейс: Реконструкция полотна</h3>
+              <p>
+                AI по промту восстановил утраченный фрагмент картины в стилистике эпохи для
+                учебного арт-проекта и дискуссии с преподавателем.
+              </p>
+            </article>
+            <article class="feature-card reveal">
+              <span class="icon">🎥</span>
+              <h3>Кейс: Визуал для питчинга</h3>
+              <p>
+                Студенты собрали moodboard и аниматик для защиты идеи перед экспертами, сократив
+                срок подготовки презентации в 3 раза.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-soft" id="stack">
+        <div class="container">
+          <h2 class="reveal">Стек инструментов промт-инженера</h2>
+          <div class="tool-grid">
+            <div class="tool-chip reveal">Midjourney</div>
+            <div class="tool-chip reveal">DALL-E</div>
+            <div class="tool-chip reveal">Runway</div>
+            <div class="tool-chip reveal">Pika</div>
+            <div class="tool-chip reveal">ChatGPT</div>
+            <div class="tool-chip reveal">Claude</div>
+            <div class="tool-chip reveal">Notion</div>
+            <div class="tool-chip reveal">Figma</div>
+          </div>
+        </div>
+      </section>
+
       <section class="section" id="team">
         <div class="container">
           <h2 class="reveal">Команда</h2>
@@ -199,7 +273,7 @@
               <h3>Дуничевская София</h3>
               <p class="role">Вёрстка и настройка сайта на Tilda</p>
               <p><strong>Тел:</strong> +7 950 047-11-17</p>
-              <p><strong>Локация:</strong> СПбГЭТУ «ЛЭТИ», Санкт-Петербург</p>
+              <p><strong>Email:</strong> sofidunich@mail.ru</p>
             </article>
           </div>
         </div>
@@ -211,8 +285,7 @@
             <h2>Контакты</h2>
             <p><strong>Телефон:</strong> +7 911 795-15-34</p>
             <p><strong>Email:</strong> Mariya.safaryants@bk.ru</p>
-            <p><strong>Telegram:</strong> @your_telegram_here</p>
-            <p class="replace-note">Можно заменить Telegram на реальный username команды.</p>
+            <p><strong>Локация:</strong> СПбГЭТУ «ЛЭТИ», Санкт-Петербург</p>
           </div>
           <form id="feedbackForm" class="contact-form reveal">
             <label for="name">Имя</label>
@@ -226,6 +299,37 @@
 
             <button type="submit" class="btn">Отправить</button>
           </form>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="container">
+          <h2 class="reveal">FAQ</h2>
+          <div class="faq-grid">
+            <details class="faq-item reveal">
+              <summary>Нужны ли навыки программирования?</summary>
+              <p>Нет, базовый уровень достаточен. Важно научиться структурно формулировать задачу.</p>
+            </details>
+            <details class="faq-item reveal">
+              <summary>Можно ли применить это вне кино?</summary>
+              <p>Да, подход работает в дизайне, образовании, маркетинге, аналитике и медиа.</p>
+            </details>
+            <details class="faq-item reveal">
+              <summary>Как быстро получить результат?</summary>
+              <p>Первые качественные промты обычно получаются уже в течение 1-2 недель практики.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-soft cta-final" id="final">
+        <div class="container reveal">
+          <h2>Готовы прокачать проект до уровня будущей индустрии?</h2>
+          <p>
+            Промт-инжиниринг уже становится базовой компетенцией в креативной сфере. Начните сейчас
+            и покажите преподавателю проект, который выглядит как стартап будущего.
+          </p>
+          <a href="#contacts" class="btn">Связаться с командой</a>
         </div>
       </section>
     </main>
